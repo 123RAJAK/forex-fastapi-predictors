@@ -1,7 +1,7 @@
 # main.py
 from fastapi import FastAPI
 from pydantic import BaseModel
-from Agent1 import get_forex_prediction
+from agent1 import get_forex_prediction
 
 app = FastAPI()
 
