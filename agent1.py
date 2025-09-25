@@ -1,8 +1,6 @@
 from agno.agent import Agent
-from agno.models.openai import OpenAIChat
 from agno.models.groq import Groq
 from agno.tools.duckduckgo import DuckDuckGoTools
-from agno.tools.yfinance import YFinanceTools
 
 import os
 from dotenv import load_dotenv
@@ -19,6 +17,7 @@ agent = Agent(
     markdown=True
 )
 
+#agent.print_response("What will be the forex prices after 10 days")
 def get_forex_prediction(prompt: str):
     return agent.run(prompt)  
 
